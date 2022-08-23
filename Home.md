@@ -1,19 +1,21 @@
-Welcome to the Win32-Proto wiki!
+
+`#define no_init_all`  
+`#define WIN32_LEAN_AND_MEAN`  
+`#define _CRT_SECURE_NO_WARNINGS`  
 
 `#pragma comment( linker, "/subsystem:windows" )`  
-`#pragma comment( linker, "/subsystem:console" )`
+`#pragma comment( linker, "/subsystem:console" )`  
+`
+#pragma comment(linker, "\"/manifestdependency:type='win32' \   
+name='Microsoft.Windows.Common-Controls' version='6.0.0.0' \   
+processorArchitecture='*' publicKeyToken='6595b64144ccf1df' language='*'\"")`  
 
-<a href="https://www.google.co.kr/" target="_blank">GOOGLE</a>
-
-| 값 | 의미 | 기본값 |
+| Data Type | Definition | Description |
 |---|:---:|---:|
-| `static` | 유형(기준) 없음 / 배치 불가능 | `static` |
-| `relative` | 요소 자신을 기준으로 배치 |  |
-| `absolute` | 위치 상 부모(조상)요소를 기준으로 배치 |  |
-| `fixed` | 브라우저 창을 기준으로 배치 |  |
+| `BOOL` | int | Boolean variabl true or false |
+| `BYTE` | unsigned char | A byte(8 bits) |
+| `DWORD` | unsigned long | A 32-bit unsgined integer 0 ~ 4294697295 |
+| `FLOAT` | float | A floating-point variable |
+| `LPCSTR` | __nullterminated const char | pointer to a constant null-terminated sting of 8-bit(ANSI) characters |
+| `FLOAT` |float | A floating-point variable |
 
-> 인용문을 작성하세요!
->> 중첩된 인용문(nested blockquote)을 만들 수 있습니다.
->>> 중중첩된 인용문 1
->>> 중중첩된 인용문 2
->>> 중중첩된 인용문 3
